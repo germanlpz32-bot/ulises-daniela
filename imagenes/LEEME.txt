@@ -1,0 +1,5 @@
+Agrega portada.jpg y foto1.jpg a foto4.jpg aquí.
+
+Cuenta regresiva: agrega cuenta-regresiva.jpg (foto vertical) en esta carpeta.
+
+V10: las fotos del sobre usan foto1.jpg, foto2.jpg y foto3.jpg.

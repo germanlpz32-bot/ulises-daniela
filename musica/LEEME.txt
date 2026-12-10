@@ -1,0 +1,1 @@
+Coloca tu archivo MP3 autorizado aquí con el nombre cancion.mp3. Edita cancion y artista en config.js.
